@@ -70,8 +70,7 @@ async function ejecutarAccion()  {
                 };
 
                const config = {
-                method: 'POST',
-                body: JSON.stringify(nuevoProducto), 
+                method: 'POST',/// se especifica el verbo  que se va a usar con el GET no es necesario  
                  headers: {
                     'Content-Type': 'application/json' // se Avisa que es un JSON  
                 }
